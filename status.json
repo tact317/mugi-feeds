@@ -1,1 +1,12 @@
-{"s":{"BRAND":"resting","GAME":"waiting_owner","HQ":"resting","IDEA":"resting","SALES":"resting","TOOLS":"resting"},"updated":"2026-12-02T16:28:15+09:00","v":1}
+{
+  "s": {
+    "BRAND": "resting",
+    "GAME": "waiting_owner",
+    "HQ": "resting",
+    "IDEA": "resting",
+    "SALES": "resting",
+    "TOOLS": "resting"
+  },
+  "updated": "2026-12-02T17:40:00+09:00",
+  "v": 1
+}
